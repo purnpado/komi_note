@@ -1,0 +1,142 @@
+꼬미노트 비영리 사용 라이선스 2.0
+Kkomi Note Noncommercial Use License 2.0
+
+Copyright (c) 2026 purnpado
+배포 저장소 / Distribution repository: https://github.com/purnpado/komi_note
+
+======================================================================
+한국어
+======================================================================
+
+제1조 (목적)
+이 라이선스는 꼬미노트(이하 "이 소프트웨어")를 누구나 비영리 목적으로
+무료로 사용하고 나눌 수 있게 하는 것을 목적으로 합니다.
+
+제2조 (용어)
+1. "이 소프트웨어"란 배포 저장소의 릴리즈로 내려받는 실행 파일과 압축
+   파일, 그리고 함께 제공되는 문서를 말합니다.
+2. "배포"란 이 소프트웨어의 복제본을 다른 사람에게 주거나, 내려받을 수
+   있게 하는 것을 말합니다.
+3. "영리 목적"이란 이 소프트웨어로 금전적 대가나 상업적 이익을 얻는 것을
+   말합니다. 다음을 포함하며, 이에 한정하지 않습니다.
+   가. 이 소프트웨어를 판매하거나 돈을 받고 배포하는 것
+   나. 이 소프트웨어를 유료 상품·유료 서비스·유료 구독에 포함하거나
+       함께 제공하는 것
+   다. 이 소프트웨어의 사용 자체에 요금, 광고 수익, 회원 가입 조건 등
+       대가를 붙이는 것
+4. 다음은 영리 목적으로 보지 않습니다.
+   가. 교사·강사·교직원 등이 학생 관리, 수업, 업무를 위해 사용하는 것
+       (근무하는 기관이 영리기관이어도 이 소프트웨어 자체로 대가를 받지
+       않으면 허용됩니다)
+   나. 학교, 교육청, 연구기관, 비영리 단체의 사용
+   다. 개인의 학습, 연구, 시험 사용
+   라. 연수·강의·수업에서 이 소프트웨어를 소개하거나 사용법을 안내하는
+       것 (강사료를 받는 연수·강의도 포함합니다. 다만 이 소프트웨어
+       자체를 판매하거나 돈을 받고 나눠 주는 것은 허용되지 않습니다)
+
+제3조 (허락)
+이 라이선스의 조건을 지키는 한, 누구나 이 소프트웨어를 비영리 목적으로
+무료로 설치·사용할 수 있고, 동료 교원 등에게 무료로 나눠 줄 수 있습니다.
+
+제4조 (나눠 줄 때 지킬 것)
+1. 릴리즈로 받은 파일을 고치지 않은 그대로 나눠 주어야 합니다.
+2. 이 라이선스 전문을 함께 주거나 배포 저장소 주소를 알려 주어야 합니다.
+3. 어떤 요금도 받을 수 없습니다.
+
+제5조 (금지)
+1. 이 소프트웨어를 영리 목적으로 사용하거나 배포할 수 없습니다.
+2. 이 소프트웨어를 고치거나, 역설계·디컴파일하거나, 그렇게 만든 것을
+   배포할 수 없습니다. 다만 법이 명시적으로 허용하는 범위는 예외입니다.
+3. 원작자 표시를 지우거나, 다른 사람이 만든 것처럼 보이게 하거나,
+   원작자의 공식 배포판이 아닌 것을 공식 배포판처럼 보이게 할 수 없습니다.
+
+제6조 (보증 없음과 책임 제한)
+이 소프트웨어는 "있는 그대로" 제공됩니다. 원작자는 이 소프트웨어가
+특정 목적에 맞는지, 오류가 없는지, 자료를 안전하게 지키는지 등에 대해
+어떤 보증도 하지 않습니다. 법이 허용하는 범위에서, 원작자는 이 소프트웨어
+사용으로 생긴 자료 손실, 개인정보 유출, 그 밖의 어떤 손해에도 책임지지
+않습니다. 학생 자료의 백업과 보호, 학교생활기록부 등 공식 기록의 최종
+확인은 사용자가 책임집니다.
+
+제7조 (권리 종료)
+이 라이선스를 어기면 이 라이선스로 받은 권리는 자동으로 끝납니다.
+다만 원작자에게서 위반 사실을 처음 통지받은 날부터 30일 안에 위반을
+바로잡으면 권리가 다시 살아납니다.
+
+제8조 (별도 허락)
+원작자는 이 라이선스와 다른 조건으로 이 소프트웨어의 사용을 따로
+허락할 수 있습니다. 영리 목적 사용 문의, 의견, 오류 신고는 배포 저장소의
+Issues(https://github.com/purnpado/komi_note/issues)로 남겨 주십시오.
+
+제9조 (이전 버전)
+2026년 11월 28일 전에 "꼬미노트 비영리 소스 공개 라이선스 1.0"으로 받은
+버전은 그 라이선스를 따릅니다. 그 뒤의 버전은 이 라이선스를 따릅니다.
+
+제10조 (해석)
+이 라이선스는 대한민국 법에 따라 해석합니다. 한국어와 영어 내용이 서로
+다르면 한국어 내용을 따릅니다.
+
+======================================================================
+English
+======================================================================
+
+Section 1 (Purpose)
+This license lets anyone use and share Kkomi Note ("the Software") free of
+charge for noncommercial purposes.
+
+Section 2 (Definitions)
+1. "The Software" means the executable and archive files downloaded from the
+   releases of the distribution repository, and the documents provided with
+   them.
+2. "Distribute" means giving copies of the Software to others or making it
+   available for download.
+3. "Commercial purpose" means obtaining money or commercial benefit from the
+   Software, including selling it, bundling it with paid products, services
+   or subscriptions, or charging fees, ad revenue or membership conditions
+   for its use.
+4. Use by teachers and school staff for student management, classes and
+   work; use by schools, education offices, research institutes and
+   nonprofits; personal study and testing; and introducing the Software in
+   trainings or lectures (even paid ones, as long as the Software itself is
+   not sold) are not commercial purposes.
+
+Section 3 (Permission)
+As long as you follow this license, anyone may install and use the Software
+free of charge for noncommercial purposes and share it free of charge with
+others such as fellow teachers.
+
+Section 4 (When sharing)
+1. Share the release files unmodified.
+2. Include the full text of this license or the address of the distribution
+   repository.
+3. Do not charge any fee.
+
+Section 5 (Prohibited)
+1. Using or distributing the Software for commercial purposes.
+2. Modifying, reverse engineering or decompiling the Software, or
+   distributing anything made that way, except as expressly permitted by law.
+3. Removing the author notice, presenting the Software as made by someone
+   else, or presenting unofficial builds as official releases.
+
+Section 6 (No warranty, limitation of liability)
+The Software is provided "as is", without any warranty. To the extent
+permitted by law, the author is not liable for data loss, personal data
+leaks or any other damage arising from its use. Users are responsible for
+backing up and protecting student data and for the final review of official
+records.
+
+Section 7 (Termination)
+Your rights end automatically if you violate this license, but are restored
+if you cure the violation within 30 days of first notice from the author.
+
+Section 8 (Separate permission)
+The author may grant permission under different terms. Send inquiries,
+feedback and bug reports to the Issues of the distribution repository.
+
+Section 9 (Earlier versions)
+Versions obtained before November 28, 2026 under "Kkomi Note Noncommercial
+Source-Available License 1.0" remain under that license.
+
+Section 10 (Interpretation)
+This license is governed by the laws of the Republic of Korea. If the Korean
+and English texts differ, the Korean text prevails.
